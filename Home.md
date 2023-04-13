@@ -1,7 +1,7 @@
 Team 9
 **USELESS MACHINE**
 
-|SL.NO |TEAM MEMBERS|
+|SL.NO |movie|
 |-----|----|
 |1|AMRUTA |
 |2|AASTHA |
