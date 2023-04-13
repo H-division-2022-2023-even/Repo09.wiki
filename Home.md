@@ -5,5 +5,5 @@ Team 9
 |-----|----|
 |1|AMRUTA |
 |2|AASTHA |
-|3|SAMBHARAM|
+|3|SAMBHRAM|
 |4|SANDEEP|
