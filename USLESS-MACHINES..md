@@ -1,9 +1,6 @@
 
 
 
-# USELESS MACHINES 
-
-
 |Sl.no| Team members|
 |-----|----|
 |1| Aastha Neeralgi|
