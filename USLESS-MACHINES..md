@@ -1,12 +1,7 @@
 
 
 
-|Sl.no| Team members|
-|-----|----|
-|1| Aastha Neeralgi|
-|2| Amruta Herur|
-|3| Sambhram D |
-|4| Sandeep Reddy |
+
 
 ## INFORMATION GATHERING 
 
