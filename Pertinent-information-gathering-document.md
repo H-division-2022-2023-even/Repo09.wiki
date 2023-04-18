@@ -1,5 +1,4 @@
 
-## INFORMATION GATHERING 
 
 
 
