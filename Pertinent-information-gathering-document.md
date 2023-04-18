@@ -12,7 +12,8 @@ https://gfycat.com/veneratedsadaltiplanochinchillamouse
 
 Useless machines:
 
-In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind.
-![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fofcoursethatsathing%2Fcomments%2F8hap69%2Fadvanced_useless_machine%2F&psig=AOvVaw2k0yyR74Fo31kPxQ870bZK&ust=1681910255550000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCOjAi5PCs_4CFQAAAAAdAAAAABAI)
+In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind. The main intention of making the machine is to relieve mind and to be used as a fun toy.
+![image](https://leyanda.de/images/useless_adv/useless_12_1024.jpg)
+
 Bookmarked link:
 https://hackaday.com/2014/06/19/this-useless-machine-now-plays-with-fire/
