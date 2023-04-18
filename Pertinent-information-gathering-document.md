@@ -9,3 +9,9 @@ A useless machine or useless box is a device which has a function but its direct
 
 Bookmarked links:
 https://gfycat.com/veneratedsadaltiplanochinchillamouse
+
+Useless machines:
+
+In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind.
+Bookmarked link:
+https://hackaday.com/2014/06/19/this-useless-machine-now-plays-with-fire/
