@@ -5,4 +5,3 @@ In my opinion the useless machines are those machines that doesn't have purpose 
 ![image](https://leyanda.de/images/useless_adv/useless_12_1024.jpg)
 
 Bookmarked link:
-https://hackaday.com/2014/06/19/this-useless-machine-now-plays-with-fire/
