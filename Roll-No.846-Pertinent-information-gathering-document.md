@@ -4,4 +4,4 @@ Useless machines:
 In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind. The main intention of making the machine is to relieve mind and to be used as a fun toy.
 ![image](https://leyanda.de/images/useless_adv/useless_12_1024.jpg)
 
-Bookmarked link:
+Bookmarked link:https://www.youtube.com/watch?v=Nqk_nWAjBus
