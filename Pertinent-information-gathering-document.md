@@ -31,4 +31,12 @@ Useless machines:
 In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind. The main intention of making the machine is to relieve mind and to be used as a fun toy. 
 ![image](https://user-images.githubusercontent.com/130632958/235978087-b235b7d2-9dde-427f-9b86-2faa89534543.png)
 
+Bookmarked link:https://www.youtube.com/watch?v=Nqk_nWAjBus
+
+**Electronic components **:- Motor, Circuit board, Snap switch, DPDT Toggle switch, Two color LED, Battery Holder, 100 ohm and 220 ohm resistors, Laser cut acrylic motor mount, base with mounting screw holes and arm Screws, washers and nut Set of four acrylic mounting washers.
+
+Also required Solder Soldering Iron Flush cutters Small size philips screw driver (x shape) Small size flat blade screw driver Some form of box (if you choose to use one) 3x AAA Batteries.
+
+working :-
+
 
