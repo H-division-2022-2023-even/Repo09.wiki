@@ -95,7 +95,8 @@ Role Description Trigger User sees that the switch is turned OFF. Wants to turn 
 
 Usually, a useless machine is a machine whose only function is to turn itself off. When you flip the power switch to turn it on, an arm pops out of the box and turns the power switch back off. In this project, whenever you light this candle, it automatically blows itself out.
 
-image
+![image](https://user-images.githubusercontent.com/130632958/235979470-cd1a7efd-0e7a-4bef-a583-cc14be76759f.png)
+
 
 Bookmark link: https://hackaday.com/2014/06/19/this-useless-machine-now-plays-with-fire/
 
@@ -106,10 +107,21 @@ The Control Circuit image
 A power supply is also required for the power circuit.
 
 Then prototype the control circuit on a breadboard
+![image](https://user-images.githubusercontent.com/130632958/235979609-bc0426e5-e6a7-47b9-b6f7-5c95d449f987.png)
+
+
+
 
 Solder the control circuit onto to PCB
+![image](https://user-images.githubusercontent.com/130632958/235980122-dda3235e-8614-4097-8625-653d83d952b5.png)
+![image](https://user-images.githubusercontent.com/130632958/235980173-72ab1f5e-ffe5-4419-90ae-8de08a1bf132.png)
+
+
 
 Mount the circuit boards into insulated project enclosures.
+![image](https://user-images.githubusercontent.com/130632958/235979872-3f12f652-e93a-413b-aea1-df349cfa102b.png)
+
+
 
 Mount the light sensor to the candle stand
 
