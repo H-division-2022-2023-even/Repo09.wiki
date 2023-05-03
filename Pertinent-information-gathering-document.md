@@ -8,4 +8,7 @@ Using a IR sensor we can build a useless machine where the sensor senses the han
 
 Bookmarked links: https://gfycat.com/veneratedsadaltiplanochinchillamouse
 
+**Roll number 807:**
+Useless machines: A useless machine is a type of mechanical device that serves no practical purpose other than to entertain or amuse people.
 
+Useless machines can be constructed in various ways, but the basic design involves a motor, a switch, and an arm or lever that extends out from the box. The device can be made from a variety of materials, including wood, plastic, or metal.
