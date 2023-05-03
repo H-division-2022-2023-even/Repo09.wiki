@@ -9,9 +9,66 @@ This is done with a simple light sensor and a small air pump. When the sensor de
 
  The Control Circuit
 ![image](https://user-images.githubusercontent.com/130632958/235973505-70e8d7b0-c583-46e0-a91f-0fd2012b5450.png)
+
 A power supply is also required for the power circuit.
+
 Then prototype the control circuit on a breadboard
+
 Solder the control circuit onto to PCB
+
 Mount the circuit boards into insulated project enclosures.
+
 Mount the light sensor to the candle stand
+
+**Materials:**
+
+Tielight Candle
+
+Candle Holder/Stand With Back Plate
+
+Air Pump (Rated for at least 1500cc per minute or a 20 gallon fish tank)
+
+Airline Tubing
+
+CdS Photoresistor (light dependent resistor)
+
+10k Trimmer/Potentiometer (variable resistor)
+
+2 x 100 microfarad capacitor
+
+10 kohm resistor
+
+100 kohm resistor
+
+555 Timer IC
+
+Power MOSFET Transistor (such as IRF510)
+
+Relay (5VDC 20mA coil, 125VAC 0.5A contacts)
+
+Diode (rated for 1A)
+
+2 x Printed Circuit Board
+
+2 x Insulated Project Enclosure
+
+Heat Shrink Tubing
+
+5V Power Supply (such as a USB charger)
+
+Extension Cord (optional)
+
+Tools:
+
+Drill and Bit Set
+
+Knife
+
+Wire Strippers
+
+Soldering Iron and Solder
+
+Brown Marker
+
+
 
