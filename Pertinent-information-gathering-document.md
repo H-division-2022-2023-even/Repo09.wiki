@@ -39,4 +39,6 @@ Also required Solder Soldering Iron Flush cutters Small size philips screw drive
 
 working :-
 
+The switch
+A physical switch has two states: ON and OFF. When it's ON the current flows through it; when it's turned OFF it blocks the current by cutting the flow.
 
