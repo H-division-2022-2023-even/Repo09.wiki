@@ -11,6 +11,8 @@ Bookmarked links: https://gfycat.com/veneratedsadaltiplanochinchillamouse
 
 
 
+
+
 **Roll number 807:**
 
 Useless machines: A useless machine is a type of mechanical device that serves no practical purpose other than to entertain or amuse people.
@@ -22,8 +24,11 @@ Bookmark Link: https://www.youtube.com/watch?v=elILWnwY9bU&t=16s
 
 
 
+
 **Roll number 847:**
 Useless machines:
 
 In my opinion the useless machines are those machines that doesn't have purpose or use and one and only use of the useless machines is to entertain the human mind. The main intention of making the machine is to relieve mind and to be used as a fun toy. 
+![image](https://user-images.githubusercontent.com/130632958/235978087-b235b7d2-9dde-427f-9b86-2faa89534543.png)
+
 
