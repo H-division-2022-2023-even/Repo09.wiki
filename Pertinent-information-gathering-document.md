@@ -42,5 +42,10 @@ working :-
 The switch
 A physical switch has two states: ON and OFF. When it's ON the current flows through it; when it's turned OFF it blocks the current by cutting the flow.
 ![image](https://user-images.githubusercontent.com/130632958/235978654-adbfb530-c1b7-4473-8bb7-fa903a88f9b4.png)
+In programming the switch can be represented as boolean values TRUE and FALSE.
+
+How can we represent the switch in a programming language? For simplicity let's track if the switch is ON. We can do this by declaring a variable called isSwitchOn and setting it to false. This represents that the switch is OFF. As we know The Useless Machine is turned OFF before the user turns it ON.
+
+var isSwitchOn = false;
 
 
